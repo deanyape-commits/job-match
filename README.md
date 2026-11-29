@@ -111,7 +111,6 @@ database/
   migrations/   ← tablas en español + triggers y procedimiento (2026_11_22_000017_…)
   factories/    seeders/
 resources/views/  ← vistas Blade por rol
-docs/             ← modelo de datos y resumen para el informe
 ```
 
 ## Imágenes
@@ -121,8 +120,3 @@ Fotografías de [Unsplash](https://unsplash.com) bajo la Licencia Unsplash (uso 
 - Portada: *Team collaborating around a computer in an office*
 - Login y registro: *Six colleagues collaborating around a conference table with laptops*
 - Sección para empresas: *Two professionals shaking hands across a table*
-
-## Documentación
-
-- [`docs/modelo-de-datos.md`](docs/modelo-de-datos.md): MER, diccionario de datos y de relaciones
-- [`docs/resumen-informe.md`](docs/resumen-informe.md): resumen técnico para el informe y la exposición
